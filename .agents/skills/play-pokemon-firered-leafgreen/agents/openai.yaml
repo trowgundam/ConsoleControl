@@ -1,0 +1,4 @@
+interface:
+  display_name: "Play Pokémon FireRed and LeafGreen"
+  short_description: "General agent guide for FireRed and LeafGreen"
+  default_prompt: "Use $play-pokemon-firered-leafgreen to play my Pokémon FireRed or LeafGreen game."
